@@ -1,5 +1,18 @@
+import Player from "./components/Player";
+
 function App() {
-  return <p>Comming soon...</p>;
+  return (
+    <main>
+      <div id="game-container">
+        <ol id="players">
+          <Player initialPlayerName="Player 1" symbol="X" />
+          <Player initialPlayerName="Player 2" symbol="O" />
+        </ol>
+        GAME BORDE
+      </div>
+      LOG
+    </main>
+  );
 }
 
 export default App;
